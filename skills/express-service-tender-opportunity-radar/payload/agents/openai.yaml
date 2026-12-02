@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "快递服务招投标采购机会雷达"
+display_name_en: "Express Service Tender Opportunity Radar"
+short_description: "查询快递寄递、快递网点与末端运营、分拣转运及快递服务外包招投标采购机会，按服务形态与计价方式分层整理。"
+description: "查询快递服务招投标采购机会，覆盖国内与国际快递寄递、电商与政务商务快递服务外包、快递网点与末端驿站运营、快递分拣转运外包、同城急送与即时快递；按寄递服务、网点运营、分拣转运、服务外包分层，依据原文整理服务范围、时效与覆盖区域、计价方式、采购阶段、资质工期、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $express-service-tender-opportunity-radar 查询与整理快递服务招投标采购机会；默认全国近30个自然日第1页，可按地区、服务形态、业务类型和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天快递寄递服务与快递服务外包招投标采购项目，先看第1页。"
+  - "查快递网点运营、末端驿站与快递分拣转运外包，区分寄递服务、网点运营与分拣转运分项。"
+  - "分析近6个月快递服务中标线索，说明服务范围、时效覆盖和金额口径。"
+examples_en:
+  - "Find nationwide express delivery and express service outsourcing tenders from the past 30 days, starting with page one."
+  - "Find express outlet operation, last-mile stations and sorting/transit outsourcing, separating delivery, outlet and sorting layers."
+  - "Analyze six months of express service awards by service scope, time efficiency coverage and amount basis."
+interface:
+  display_name: "快递服务招投标采购机会雷达"
+  short_description: "查询快递寄递、快递网点与末端运营、分拣转运及快递服务外包招投标采购机会，按服务形态与计价方式分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $express-service-tender-opportunity-radar 查询快递服务招投标采购机会，并按服务形态与计价方式分层整理。"
